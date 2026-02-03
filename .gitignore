@@ -1,0 +1,61 @@
+# ===========================================
+# Xnurta 帮助文档项目 - Git忽略配置
+# ===========================================
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE 和编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+*.bak
+*.cache
+
+# Node.js (如果后续添加构建工具)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Python (如果后续添加脚本)
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.env
+.venv
+env/
+venv/
+
+# 构建输出
+dist/
+build/
+out/
+
+# 敏感信息
+*.env
+*.env.local
+*.env.*.local
+secrets/
+credentials/
