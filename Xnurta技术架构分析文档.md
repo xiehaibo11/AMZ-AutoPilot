@@ -357,12 +357,7 @@ SDK: cdn.beschannels.com/js-sdk/collect-0.0.5.min.js
 
 ## 8. 基础设施
 
-### 8.1 云服务商 (推测)
 
-**阿里云** (高概率)
-- 使用阿里云RUM监控
-- 中国区服务优化
-- ICP备案信息: 沪ICP备18030716号-5
 
 ### 8.2 CDN分发
 

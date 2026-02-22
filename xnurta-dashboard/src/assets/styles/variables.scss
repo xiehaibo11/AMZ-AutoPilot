@@ -1,0 +1,308 @@
+/**
+ * Xnurta Design System Variables
+ * ================================
+ * Premium Black + Gold (黑金克制风)
+ * 
+ * ⚠️ 颜色禁令 - 严禁使用以下颜色：
+ * ❌ 蓝色 (Blue) - 色相 200-260
+ * ❌ 紫色 (Purple) - 色相 260-320
+ * ❌ 红色 (Red) - 色相 340-20
+ * ❌ 绿色 (Green) - 色相 80-160
+ * 
+ * ✓ 仅允许: 黑色系, 金色/琥珀色, 暖灰色系, 米色/象牙白, 棕色/咖啡色
+ */
+
+// ============================================
+// 🎨 Brand Colors (品牌色)
+// ============================================
+$color-primary: #1C1917;        // 炭墨黑 - 导航/标题/主文本
+$color-secondary: #44403C;      // 石灰 - 次级文本/边栏
+$color-cta: #CA8A04;            // 琥珀金 - 关键按钮/重要操作
+$color-cta-hover: #A16207;      // 深金 - CTA 悬停态
+$color-accent: #D4AF37;         // 亮金 - 高亮/徽章/成就
+
+// ============================================
+// 🖼️ Background Colors (背景色)
+// ============================================
+$color-bg: #FAFAF9;             // 象牙白 - 页面背景
+$color-surface: #F5F5F4;        // 暖白 - 卡片/容器背景
+$color-elevated: #FFFFFF;       // 纯白 - 悬浮元素/模态框
+$color-muted: #E7E5E4;          // 米灰 - 禁用态/分割线
+
+// Background Aliases (兼容旧命名)
+$color-background: $color-bg;
+
+// Gold Color Alias (统一金色命名)
+$color-gold: $color-cta;
+$color-gold-dark: $color-cta-hover;  // 深金色
+$color-gold-light: $color-accent;    // 亮金色
+$color-error: #57534E;  // 使用深灰替代红色错误提示
+
+// ============================================
+// ✏️ Text Colors (文字色)
+// ============================================
+$color-text: #0C0A09;           // 墨黑 - 主文字
+$color-text-secondary: #44403C; // 深灰 - 次级文字
+$color-text-muted: #78716C;     // 中灰 - 辅助说明
+$color-text-disabled: #A8A29E;  // 浅灰 - 禁用文字
+
+// ============================================
+// 📏 Border Colors (边框色)
+// ============================================
+$color-border: #D6D3D1;         // 默认边框
+$color-border-subtle: #E7E5E4;  // 浅边框
+$color-border-strong: #A8A29E;  // 强调边框
+$color-border-gold: #CA8A04;    // 金色边框
+
+// ============================================
+// 📊 Data Visualization (数据可视化 - 禁用红绿)
+// ============================================
+$color-positive: #D4AF37;       // 上涨/正向 - 亮金 (替代绿色)
+$color-negative: #57534E;       // 下跌/负向 - 深灰 (替代红色)
+$color-neutral: #A8A29E;        // 持平/中性 - 中灰
+$color-warning: #F59E0B;        // 警告 - 琥珀
+$color-highlight: #CA8A04;      // 强调 - 纯金
+
+// Chart Colors (图表配色序列)
+$chart-1: #CA8A04;              // 主金色 - 主要数据线
+$chart-2: #1C1917;              // 炭黑 - 次要数据线
+$chart-3: #78716C;              // 暖灰 - 第三数据
+$chart-4: #D4AF37;              // 亮金 - 高亮数据
+$chart-5: #44403C;              // 石灰 - 第五数据
+$chart-6: #A16207;              // 深金 - 第六数据
+
+// ============================================
+// 🌙 Dark Mode Colors (深色模式)
+// ============================================
+$dark-bg: #0C0A09;
+$dark-surface: #1C1917;
+$dark-elevated: #292524;
+$dark-text: #FAFAF9;
+$dark-text-secondary: #A8A29E;
+$dark-border: #44403C;
+$dark-cta: #D4AF37;
+
+// ============================================
+// ✒️ Typography (字体系统)
+// ============================================
+$font-heading: 'Bodoni Moda', serif;
+$font-sans: 'Jost', sans-serif;
+$font-mono: 'JetBrains Mono', monospace;
+
+// Font Family Aliases
+$font-body: $font-sans;
+
+// Font Sizes
+$text-display: 64px;
+$text-h1: 48px;
+$text-h2: 36px;
+$text-h3: 24px;
+$text-h4: 20px;
+$text-body: 16px;
+$text-small: 14px;
+$text-caption: 12px;
+$text-data: 32px;
+
+// Font Size Aliases (兼容旧命名)
+$text-base: $text-body;
+$text-lg: $text-h4;           // 20px
+$text-xl: $text-h3;           // 24px
+$text-2xl: $text-h2;          // 36px
+$text-3xl: $text-h1;          // 48px
+$text-sm: $text-small;
+$text-xs: $text-caption;
+
+// Line Heights
+$leading-tight: 1.1;
+$leading-snug: 1.25;
+$leading-normal: 1.5;
+$leading-relaxed: 1.6;
+
+// Font Weights
+$font-light: 300;
+$font-regular: 400;
+$font-medium: 500;
+$font-semibold: 600;
+$font-bold: 700;
+
+// ============================================
+// 📐 Spacing System (间距系统)
+// ============================================
+$space-1: 4px;
+$space-2: 8px;
+$space-3: 12px;
+$space-4: 16px;
+$space-5: 20px;
+$space-6: 24px;
+$space-8: 32px;
+$space-10: 40px;
+$space-12: 48px;
+$space-16: 64px;
+$space-20: 80px;
+$space-24: 96px;
+
+// Spacing Aliases (兼容旧命名)
+$spacing-xs: $space-1;
+$spacing-sm: $space-2;
+$spacing-md: $space-4;
+$spacing-lg: $space-6;
+$spacing-xl: $space-8;
+
+// ============================================
+// 🔲 Border Radius (圆角系统)
+// ============================================
+$radius-sm: 4px;
+$radius-md: 8px;
+$radius-lg: 12px;
+$radius-xl: 16px;
+$radius-2xl: 24px;
+$radius-full: 9999px;
+
+// ============================================
+// 🌑 Shadows (阴影系统)
+// ============================================
+$shadow-xs: 0 1px 2px rgba(12, 10, 9, 0.04);
+$shadow-sm: 0 2px 4px rgba(12, 10, 9, 0.06);
+$shadow-md: 0 4px 8px rgba(12, 10, 9, 0.08);
+$shadow-lg: 0 8px 16px rgba(12, 10, 9, 0.10);
+$shadow-xl: 0 16px 32px rgba(12, 10, 9, 0.12);
+$shadow-2xl: 0 24px 48px rgba(12, 10, 9, 0.16);
+
+// Gold Shadows (金色光晕 - CTA 专用)
+$shadow-gold: 0 4px 20px rgba(202, 138, 4, 0.25);
+$shadow-gold-lg: 0 8px 30px rgba(202, 138, 4, 0.35);
+
+// Inner Shadow
+$shadow-inner: inset 0 2px 4px rgba(12, 10, 9, 0.06);
+
+// ============================================
+// 🎬 Animation (动效系统)
+// ============================================
+$duration-fast: 150ms;
+$duration-base: 250ms;
+$duration-slow: 400ms;
+$duration-slower: 600ms;
+
+$ease-out: cubic-bezier(0.4, 0, 0.2, 1);
+$ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+$ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+// ============================================
+// 📱 Breakpoints (响应式断点)
+// ============================================
+$breakpoint-xs: 375px;
+$breakpoint-sm: 640px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 1024px;
+$breakpoint-xl: 1280px;
+$breakpoint-2xl: 1536px;
+
+// ============================================
+// 🔧 Z-Index Scale
+// ============================================
+$z-dropdown: 100;
+$z-sticky: 200;
+$z-fixed: 300;
+$z-modal-backdrop: 400;
+$z-modal: 500;
+$z-popover: 600;
+$z-tooltip: 700;
+
+// ============================================
+// CSS Custom Properties (供 JS 使用)
+// ============================================
+:root {
+  // Brand Colors
+  --color-primary: #{$color-primary};
+  --color-secondary: #{$color-secondary};
+  --color-cta: #{$color-cta};
+  --color-cta-hover: #{$color-cta-hover};
+  --color-accent: #{$color-accent};
+  
+  // Background Colors
+  --color-bg: #{$color-bg};
+  --color-surface: #{$color-surface};
+  --color-elevated: #{$color-elevated};
+  --color-muted: #{$color-muted};
+  
+  // Text Colors
+  --color-text: #{$color-text};
+  --color-text-secondary: #{$color-text-secondary};
+  --color-text-muted: #{$color-text-muted};
+  --color-text-disabled: #{$color-text-disabled};
+  
+  // Border Colors
+  --color-border: #{$color-border};
+  --color-border-subtle: #{$color-border-subtle};
+  --color-border-strong: #{$color-border-strong};
+  --color-border-gold: #{$color-border-gold};
+  
+  // Data Visualization
+  --color-positive: #{$color-positive};
+  --color-negative: #{$color-negative};
+  --color-neutral: #{$color-neutral};
+  --color-warning: #{$color-warning};
+  --color-highlight: #{$color-highlight};
+  
+  // Chart Colors
+  --chart-1: #{$chart-1};
+  --chart-2: #{$chart-2};
+  --chart-3: #{$chart-3};
+  --chart-4: #{$chart-4};
+  --chart-5: #{$chart-5};
+  --chart-6: #{$chart-6};
+  
+  // Typography
+  --font-heading: #{$font-heading};
+  --font-sans: #{$font-sans};
+  --font-mono: #{$font-mono};
+  
+  // Shadows
+  --shadow-xs: #{$shadow-xs};
+  --shadow-sm: #{$shadow-sm};
+  --shadow-md: #{$shadow-md};
+  --shadow-lg: #{$shadow-lg};
+  --shadow-xl: #{$shadow-xl};
+  --shadow-2xl: #{$shadow-2xl};
+  --shadow-gold: #{$shadow-gold};
+  --shadow-gold-lg: #{$shadow-gold-lg};
+  
+  // Spacing
+  --space-1: #{$space-1};
+  --space-2: #{$space-2};
+  --space-3: #{$space-3};
+  --space-4: #{$space-4};
+  --space-5: #{$space-5};
+  --space-6: #{$space-6};
+  --space-8: #{$space-8};
+  --space-10: #{$space-10};
+  --space-12: #{$space-12};
+  --space-16: #{$space-16};
+  
+  // Border Radius
+  --radius-sm: #{$radius-sm};
+  --radius-md: #{$radius-md};
+  --radius-lg: #{$radius-lg};
+  --radius-xl: #{$radius-xl};
+  --radius-2xl: #{$radius-2xl};
+  --radius-full: #{$radius-full};
+  
+  // Animation
+  --duration-fast: #{$duration-fast};
+  --duration-base: #{$duration-base};
+  --duration-slow: #{$duration-slow};
+  --duration-slower: #{$duration-slower};
+  --ease-out: #{$ease-out};
+  --ease-spring: #{$ease-spring};
+}
+
+// Dark Mode
+[data-theme="dark"] {
+  --color-bg: #{$dark-bg};
+  --color-surface: #{$dark-surface};
+  --color-elevated: #{$dark-elevated};
+  --color-text: #{$dark-text};
+  --color-text-secondary: #{$dark-text-secondary};
+  --color-border: #{$dark-border};
+  --color-cta: #{$dark-cta};
+}

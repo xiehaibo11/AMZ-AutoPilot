@@ -1,0 +1,572 @@
+/**
+ * Xnurta Main Styles
+ * ==================
+ * Premium Black + Gold Design System
+ */
+
+@use './variables.scss' as *;
+
+// ============================================
+// Reset & Base
+// ============================================
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: $font-sans;
+  font-size: $text-body;
+  line-height: $leading-relaxed;
+  color: $color-text;
+  background-color: $color-bg;
+}
+
+// ============================================
+// Typography
+// ============================================
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-heading;
+  font-weight: $font-semibold;
+  line-height: $leading-tight;
+  color: $color-text;
+}
+
+h1 { font-size: $text-h1; }
+h2 { font-size: $text-h2; }
+h3 { font-size: $text-h3; }
+h4 { font-size: $text-h4; }
+
+p {
+  color: $color-text-secondary;
+  line-height: $leading-relaxed;
+}
+
+a {
+  color: $color-cta;
+  text-decoration: none;
+  transition: color $duration-fast $ease-out;
+  
+  &:hover {
+    color: $color-cta-hover;
+  }
+}
+
+// ============================================
+// Buttons
+// ============================================
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $space-2;
+  padding: 12px 24px;
+  font-family: $font-sans;
+  font-size: 15px;
+  font-weight: $font-semibold;
+  border-radius: $radius-md;
+  border: none;
+  cursor: pointer;
+  transition: all $duration-base $ease-out;
+  
+  &:focus-visible {
+    outline: 2px solid $color-cta;
+    outline-offset: 2px;
+  }
+}
+
+.btn-primary {
+  @extend .btn;
+  background: $color-cta;
+  color: white;
+  box-shadow: $shadow-gold;
+  
+  &:hover {
+    background: $color-cta-hover;
+    transform: translateY(-2px);
+    box-shadow: $shadow-gold-lg;
+  }
+  
+  &:active {
+    transform: translateY(0);
+  }
+  
+  &:disabled {
+    background: $color-muted;
+    color: $color-text-disabled;
+    box-shadow: none;
+    cursor: not-allowed;
+    transform: none;
+  }
+}
+
+.btn-secondary {
+  @extend .btn;
+  background: transparent;
+  color: $color-primary;
+  border: 2px solid $color-primary;
+  
+  &:hover {
+    background: $color-primary;
+    color: white;
+  }
+}
+
+.btn-ghost {
+  @extend .btn;
+  background: transparent;
+  color: $color-text-secondary;
+  
+  &:hover {
+    background: $color-muted;
+    color: $color-text;
+  }
+}
+
+// ============================================
+// Cards
+// ============================================
+.card {
+  background: $color-surface;
+  border: 1px solid $color-border-subtle;
+  border-radius: $radius-lg;
+  padding: $space-6;
+  transition: all $duration-base $ease-out;
+}
+
+.card-elevated {
+  background: $color-elevated;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+  padding: $space-6;
+  box-shadow: $shadow-md;
+}
+
+.card-glass {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(28, 25, 23, 0.06);
+  border-radius: $radius-lg;
+  padding: $space-6;
+}
+
+.card-highlight {
+  background: $color-elevated;
+  border: 2px solid $color-cta;
+  border-radius: $radius-lg;
+  padding: $space-6;
+  box-shadow: $shadow-gold;
+}
+
+// ============================================
+// KPI Card
+// ============================================
+.kpi-card {
+  background: $color-elevated;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+  padding: $space-5 $space-6;
+  
+  &:hover {
+    border-color: $color-border-gold;
+    box-shadow: $shadow-md;
+  }
+}
+
+.kpi-header {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+  margin-bottom: $space-3;
+}
+
+.kpi-icon {
+  width: 32px;
+  height: 32px;
+  background: $color-surface;
+  border-radius: $radius-md;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: $color-cta;
+}
+
+.kpi-label {
+  font-family: $font-sans;
+  font-size: $text-caption;
+  font-weight: $font-medium;
+  color: $color-text-muted;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.kpi-value {
+  font-family: $font-mono;
+  font-size: 28px;
+  font-weight: $font-bold;
+  color: $color-text;
+  line-height: 1.2;
+}
+
+.kpi-trend {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-1;
+  font-size: $text-small;
+  font-weight: $font-semibold;
+  margin-top: $space-1;
+}
+
+.trend-up {
+  color: $color-positive;
+  
+  &::before {
+    content: '↑';
+  }
+}
+
+.trend-down {
+  color: $color-negative;
+  
+  &::before {
+    content: '↓';
+  }
+}
+
+.trend-neutral {
+  color: $color-neutral;
+  
+  &::before {
+    content: '→';
+  }
+}
+
+// ============================================
+// Badges
+// ============================================
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: $radius-sm;
+  font-size: $text-caption;
+  font-weight: $font-semibold;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.badge-active {
+  background: rgba(202, 138, 4, 0.15);
+  color: $color-cta;
+}
+
+.badge-paused {
+  background: $color-muted;
+  color: $color-text-muted;
+}
+
+.badge-premium {
+  background: linear-gradient(135deg, $color-cta 0%, $color-accent 100%);
+  color: white;
+}
+
+// ============================================
+// Tables
+// ============================================
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  
+  th {
+    background: $color-muted;
+    font-weight: $font-semibold;
+    font-size: $text-caption;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: $color-text-secondary;
+    padding: $space-3 $space-4;
+    text-align: left;
+    border-bottom: 1px solid $color-border;
+  }
+  
+  td {
+    padding: $space-3 $space-4;
+    border-bottom: 1px solid $color-border-subtle;
+    font-size: $text-small;
+    color: $color-text;
+  }
+  
+  tr:hover td {
+    background: $color-surface;
+  }
+  
+  // Numeric columns
+  td[data-type="number"] {
+    text-align: right;
+    font-family: $font-mono;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+// ============================================
+// Form Elements
+// ============================================
+.input {
+  width: 100%;
+  padding: $space-3 $space-4;
+  background: $color-elevated;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  font-family: $font-sans;
+  font-size: 15px;
+  color: $color-text;
+  transition: all $duration-fast $ease-out;
+  
+  &:hover {
+    border-color: $color-border-strong;
+  }
+  
+  &:focus {
+    border-color: $color-primary;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(28, 25, 23, 0.08);
+  }
+  
+  &::placeholder {
+    color: $color-text-disabled;
+  }
+}
+
+.select {
+  @extend .input;
+  appearance: none;
+  padding-right: 40px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2378716C' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+}
+
+// Toggle Switch
+.toggle {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  background: $color-muted;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background $duration-fast $ease-out;
+  
+  &.active {
+    background: $color-cta;
+  }
+}
+
+.toggle-knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: $shadow-sm;
+  transition: transform $duration-fast $ease-out;
+  
+  .toggle.active & {
+    transform: translateX(20px);
+  }
+}
+
+// ============================================
+// Navigation
+// ============================================
+.nav {
+  background: $color-elevated;
+  border-bottom: 1px solid $color-border;
+  padding: 0 $space-6;
+  height: 64px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-item {
+  color: $color-text-secondary;
+  font-weight: $font-medium;
+  padding: 20px $space-4;
+  transition: color $duration-fast $ease-out;
+  cursor: pointer;
+  
+  &:hover {
+    color: $color-text;
+  }
+  
+  &.active {
+    color: $color-cta;
+    border-bottom: 2px solid $color-cta;
+  }
+}
+
+// Sidebar
+.sidebar {
+  width: 260px;
+  background: $color-primary;
+  color: $color-bg;
+  padding: $space-6 0;
+  min-height: 100vh;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+  padding: $space-3 $space-6;
+  color: rgba(250, 250, 249, 0.7);
+  font-size: $text-small;
+  font-weight: $font-medium;
+  transition: all $duration-fast $ease-out;
+  cursor: pointer;
+  
+  &:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: $color-bg;
+  }
+  
+  &.active {
+    background: rgba(202, 138, 4, 0.15);
+    color: $color-accent;
+    border-left: 3px solid $color-cta;
+  }
+}
+
+// ============================================
+// Animations
+// ============================================
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { 
+    opacity: 0; 
+    transform: translateY(20px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+@keyframes goldPulse {
+  0%, 100% { 
+    box-shadow: 0 0 0 0 rgba(202, 138, 4, 0.4); 
+  }
+  50% { 
+    box-shadow: 0 0 0 8px rgba(202, 138, 4, 0); 
+  }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-fade-in {
+  animation: fadeIn $duration-base $ease-out;
+}
+
+.animate-slide-up {
+  animation: slideUp $duration-slow $ease-out;
+}
+
+.animate-pulse-gold {
+  animation: goldPulse 2s infinite;
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+// ============================================
+// Utility Classes
+// ============================================
+.text-heading {
+  font-family: $font-heading;
+}
+
+.text-mono {
+  font-family: $font-mono;
+}
+
+.text-muted {
+  color: $color-text-muted;
+}
+
+.text-gold {
+  color: $color-cta;
+}
+
+.bg-surface {
+  background: $color-surface;
+}
+
+.bg-elevated {
+  background: $color-elevated;
+}
+
+.shadow-gold {
+  box-shadow: $shadow-gold;
+}
+
+// Ad Type Border Colors (广告类型颜色条)
+.ad-type-sp {
+  border-left: 4px solid $color-cta;
+}
+
+.ad-type-sb {
+  border-left: 4px solid $color-primary;
+}
+
+.ad-type-sd {
+  border-left: 4px solid $color-text-muted;
+}
+
+// ============================================
+// Element Plus Overrides
+// ============================================
+.el-button--primary {
+  --el-button-bg-color: #{$color-cta};
+  --el-button-border-color: #{$color-cta};
+  --el-button-hover-bg-color: #{$color-cta-hover};
+  --el-button-hover-border-color: #{$color-cta-hover};
+  --el-button-active-bg-color: #{$color-cta-hover};
+  --el-button-active-border-color: #{$color-cta-hover};
+}
+
+.el-menu {
+  --el-menu-bg-color: #{$color-primary};
+  --el-menu-text-color: rgba(250, 250, 249, 0.7);
+  --el-menu-hover-bg-color: rgba(255, 255, 255, 0.08);
+  --el-menu-active-color: #{$color-accent};
+}
+
+.el-card {
+  --el-card-bg-color: #{$color-elevated};
+  --el-card-border-color: #{$color-border};
+  border-radius: $radius-lg;
+}
+
+.el-table {
+  --el-table-header-bg-color: #{$color-muted};
+  --el-table-row-hover-bg-color: #{$color-surface};
+  --el-table-border-color: #{$color-border-subtle};
+}
